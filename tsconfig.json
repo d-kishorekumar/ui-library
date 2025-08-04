@@ -1,0 +1,19 @@
+{
+    "compilerOptions": {
+      "outDir": "dist",
+      "module": "ESNext",
+      "target": "ES6",
+      "declaration": true,
+      "sourceMap": true,
+      "jsx": "react-jsx",
+      "moduleResolution": "node",
+      "skipLibCheck": true,
+      "esModuleInterop": true,
+      "strict": true,
+      "lib": ["dom", "esnext"],
+      "types": ["@types/react", "@types/mdx", "node"]
+    },
+    "include": ["src", "src/**/*.scss", "public"],
+    "exclude": ["node_modules", "dist", "storybook-static"]
+  }
+  
